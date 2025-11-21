@@ -1,0 +1,3 @@
+/home/xavier/Documents/PruebaVision/build/CMakeFiles/detector_ruido.dir
+/home/xavier/Documents/PruebaVision/build/CMakeFiles/edit_cache.dir
+/home/xavier/Documents/PruebaVision/build/CMakeFiles/rebuild_cache.dir
